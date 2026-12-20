@@ -15,8 +15,14 @@ venv/
 !.env.example
 
 # Local datasets and documents
-data/raw/
-data/rag_documents/
+# Ignore actual datasets and documents, but track folder placeholders
+data/raw/*
+!data/raw/**/
+!data/raw/**/.gitkeep
+
+data/rag_documents/*
+!data/rag_documents/**/
+!data/rag_documents/**/.gitkeep
 
 # IDE
 .vscode/
