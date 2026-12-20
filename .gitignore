@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Databricks
+.databricks/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local datasets and documents
+data/raw/
+data/rag_documents/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
